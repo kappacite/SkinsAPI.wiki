@@ -6,13 +6,13 @@ You can get a player skin in 2 forms.
 
 And there is 2 methods for this:
 
-1. ```SkinsManager#getPlayerSkinAsProperty``` give you a Property object 
+1. ```SkinsManager#getPlayerSkinAsProperty``` gives you a Property object 
 
-2. ```SkinsManager#getPlayerSkin``` give you a Skin object.
+2. ```SkinsManager#getPlayerSkin``` gives you a Skin object.
 
 You can also get the **initiale player skin**, this is the skin with the player got connected without any modification.
 
- * ```SkinsManager#getPlayerInitialeSkin``` give you the initiale player skin.
+ * ```SkinsManager#getPlayerInitialeSkin``` gives you the initiale player skin.
 
 ## Set a player skin
 
