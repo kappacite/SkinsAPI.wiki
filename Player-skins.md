@@ -39,3 +39,23 @@ There is also 2 methods for it:
 
 The ```updateSelf``` works the same as in the **setSkin** section.
 
+## Mojang & Image skin
+
+You can set a player with an image skin or with a Mojang account.
+
+**Before set a player skin with mojang/image skin you need to load it!**
+
+You can load a mojang/image skin with those methods:
+
+ * ```SkinsManager#loadMojangSkin(String player)```
+ * ```SkinsManager#loadImageSkin(File image)```
+
+Those methods are run **asynchronously** for limit the thread block.
+
+After you have loaded your mojang/image skin, you get it with:
+ * ```SkinsManager#getMojangSkin(String player)```
+ * ```SkinsManager#getImageSkin(File image)```
+
+And apply it with the setSkins methods.
+
+**If you don't load the skin before get it, it will throw an SkinNotLoadedException!**
